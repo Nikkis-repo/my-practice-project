@@ -1,4 +1,5 @@
 whoami
+pwd
 hostname
 date
 uptime
